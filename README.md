@@ -1,6 +1,6 @@
 # 假装手写（Fake Handwrite）｜该项目正在逐渐完善中，过几天发布。
 
-Windows 平台纯本地离线手写稿排版与实拍仿真渲染工具，支持在实拍稿纸或自定义图片、PDF 底稿上还原自然笔迹、透视光影与二维手写数学公式。
+Windows 平台纯本地离线手写稿排版与实拍仿真渲染工具，支持在实拍稿纸或自定义图片、PDF 底稿上还原自然笔迹、透视光影与二维手写数学公式。内置支持中文、英文、日文三种语言书写。
 
 **[下载 Windows 安装包（GitHub Releases）](https://github.com/gxxHuang/fake-handwrite/releases)** · Windows 10 / 11（64 位，依赖系统自带 Microsoft Edge）· 当前版本 v1.0.0
 
